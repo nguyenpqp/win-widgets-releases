@@ -2,6 +2,12 @@
 
 **Màn hình nền Windows 11 của bạn, có ích hơn và đẹp hơn.** WinWidgets đặt đồng hồ, lịch âm dương, thời tiết, ghi chú, nhạc và nhiều thẻ khác ngay trên hình nền, trong lớp kính mờ lấy màu từ chính ảnh nền của bạn.
 
+![Các thẻ của WinWidgets](images/cards-dark.png)
+
+Thích gọn gàng hơn? Đổi sang phong cách Fluent:
+
+![Các thẻ của WinWidgets theo phong cách Fluent](images/cards-fluent.png)
+
 ## Vì sao bạn sẽ thích
 
 - **Hợp với mọi hình nền.** Hai phong cách: kính mờ theo ảnh nền, hoặc gọn và rõ như Word và Excel. Cả hai có theme sáng và tối.
